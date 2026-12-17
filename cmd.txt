@@ -1,0 +1,4 @@
+python -m venv myenv
+myenv\scripts\activate
+python -m pip install fastapi uvicorn pydantic
+python -m uvicorn main:app --reload
